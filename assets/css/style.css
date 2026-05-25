@@ -653,7 +653,7 @@ header .close-menu {
     .mega-wrapper .tab-btn {
         width: 100%;
         border: none;
-        background: #fff;
+        background: var(--white);
         padding: 10px 5px 10px 10px;
         text-align: left;
         border-bottom: 1px solid #eee;
@@ -662,6 +662,14 @@ header .close-menu {
         align-items: center;
         cursor: pointer;
     }
+
+     .mega-wrapper  .tab-btn.active{
+        color: var(--primary);
+     }
+   .mega-wrapper  .tab-btn.active .arrow{
+    transform: rotate(90deg);
+    color: var(--primary);
+   } 
 
     .content-title {
         display: none;
